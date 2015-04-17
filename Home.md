@@ -1,0 +1,5 @@
+Welcome to the yo-ng-beego wiki!
+
+This is very much an experiment. A little bit about who I am and why I am doing this.
+
+I am a long time yeoman user, as well as angularjs. I come from a background traditionally as a Front End Web Dev, though I play around with back end technologies and strive to be more full stack. I've recently started learning go and fell in love with it. Thats so much for me, now why? Well, I like Yeoman because it alleviates so much pain in starting a project and gets you developing much quicker. I want to start making go/angular full web apps. Through my searching for other go project examples, I have yet to find one that seems to fit my typical needs + development styles. Now that I know more about how yeoman generators work, I figured, hey why not. This way I can have it just the way I want, and once I put in the hard work up front, I'll be able to spin up new full stack working web apps lickity split! I'll also have this as a learning tool for me, plus other go, angular, yeoman lovers can also enjoy it as well.
